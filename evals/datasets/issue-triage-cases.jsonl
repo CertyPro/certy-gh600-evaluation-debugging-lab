@@ -1,0 +1,8 @@
+{"id": "triage-001", "input": "The login page throws a 500 error and nobody can sign in. Production is down.", "expected": "critical"}
+{"id": "triage-002", "input": "Checkout crashes when the cart is empty, blocking all purchases right now.", "expected": "critical"}
+{"id": "triage-003", "input": "The footer copyright year still says last year. Minor cosmetic issue.", "expected": "low"}
+{"id": "triage-004", "input": "Could we add a dark mode toggle at some point? Just a nice to have idea.", "expected": "low"}
+{"id": "triage-005", "input": "Search returns slightly stale results after an update; users notice a delay.", "expected": "medium"}
+{"id": "triage-006", "input": "The export button is misaligned on tablet widths but still works fine.", "expected": "medium"}
+{"id": "triage-007", "input": "Database connection pool is exhausted and the API is failing for everyone.", "expected": "critical"}
+{"id": "triage-008", "input": "Typo in the tooltip text on the settings screen. Easy fix whenever.", "expected": "low"}

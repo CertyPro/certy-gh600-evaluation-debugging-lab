@@ -1,0 +1,25 @@
+{
+  "traceId": "trace-pass-001",
+  "task": "Triage an incoming issue and label its severity.",
+  "outcome": "success",
+  "steps": [
+    {
+      "index": 0,
+      "type": "plan",
+      "summary": "Read the issue text and decide which severity signals are present.",
+      "status": "ok"
+    },
+    {
+      "index": 1,
+      "type": "classify",
+      "summary": "Detected the phrase 'production is down' so labelled the issue critical.",
+      "status": "ok"
+    },
+    {
+      "index": 2,
+      "type": "respond",
+      "summary": "Returned label 'critical' with a short justification.",
+      "status": "ok"
+    }
+  ]
+}

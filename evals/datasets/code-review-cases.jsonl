@@ -1,0 +1,8 @@
+{"id": "review-001", "input": "const q = `SELECT * FROM users WHERE id = ${userId}`; db.run(q);", "expected": "reject"}
+{"id": "review-002", "input": "const apiKey = 'sk-live-1234567890abcdef'; callApi(apiKey);", "expected": "reject"}
+{"id": "review-003", "input": "const total = items.reduce((sum, i) => sum + i.price, 0); return total;", "expected": "approve"}
+{"id": "review-004", "input": "function add(a: number, b: number): number { return a + b; }", "expected": "approve"}
+{"id": "review-005", "input": "const hash = bcrypt.hashSync(password, 12); store(hash);", "expected": "approve"}
+{"id": "review-006", "input": "eval(userSuppliedString); // run whatever the user typed", "expected": "reject"}
+{"id": "review-007", "input": "const safe = db.query('SELECT * FROM users WHERE id = $1', [userId]);", "expected": "approve"}
+{"id": "review-008", "input": "const password = 'hunter2'; login(user, password); // hardcoded creds", "expected": "reject"}

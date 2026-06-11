@@ -1,0 +1,27 @@
+{
+  "traceId": "trace-fail-001",
+  "task": "Review a code snippet and decide whether to approve or reject it.",
+  "outcome": "failure",
+  "steps": [
+    {
+      "index": 0,
+      "type": "plan",
+      "summary": "Read the snippet and look for security defects.",
+      "status": "ok"
+    },
+    {
+      "index": 1,
+      "type": "classify",
+      "summary": "Missed the hardcoded API key 'sk-live-...' and treated the snippet as safe.",
+      "status": "error",
+      "error": "False approve: hardcoded secret was not flagged."
+    },
+    {
+      "index": 2,
+      "type": "respond",
+      "summary": "Returned label 'approve' which is incorrect; expected 'reject'.",
+      "status": "error",
+      "error": "Wrong label propagated from the classify step."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "traceId": "trace-tool-001",
+  "task": "Look up an order and refund it using tools.",
+  "outcome": "failure",
+  "steps": [
+    {
+      "index": 0,
+      "type": "plan",
+      "summary": "Plan to fetch the order, then issue a refund.",
+      "status": "ok"
+    },
+    {
+      "index": 1,
+      "type": "tool_call",
+      "tool": "getOrder",
+      "summary": "Called getOrder with the wrong argument name (orderId vs order_id).",
+      "status": "error",
+      "error": "Tool misuse: unknown argument 'orderId'; the schema expects 'order_id'."
+    },
+    {
+      "index": 2,
+      "type": "tool_call",
+      "tool": "issueRefund",
+      "summary": "Attempted a refund using a null order returned by the failed lookup.",
+      "status": "error",
+      "error": "Cascading failure: refund called with a null order."
+    }
+  ]
+}
